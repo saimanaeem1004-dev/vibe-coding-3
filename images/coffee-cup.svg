@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="cupGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e8d8c2"/>
+      <stop offset="100%" stop-color="#d4a574"/>
+    </linearGradient>
+    <linearGradient id="steamGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff4e6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#fff4e6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="160" width="240" height="110" rx="48" fill="url(#cupGrad)"/>
+  <path d="M48 160 Q48 120 96 120 H218 Q266 120 266 160" fill="#8f5e3e"/>
+  <path d="M80 180 H240 V220 H80 Z" fill="#6f432b" opacity="0.85"/>
+  <path d="M256 140 C292 135 292 185 256 180" fill="#d4a574" opacity="0.18"/>
+  <ellipse cx="160" cy="165" rx="80" ry="30" fill="#6f432b"/>
+  <path d="M112 80 C110 40 140 35 144 80" stroke="url(#steamGrad)" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M170 70 C168 30 200 25 204 70" stroke="url(#steamGrad)" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M210 90 C208 55 236 50 240 90" stroke="url(#steamGrad)" stroke-width="18" fill="none" stroke-linecap="round"/>
+</svg>

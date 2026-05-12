@@ -112,7 +112,12 @@ button {
 
 .hero-content {
     position: relative;
-    max-width: 800px;
+    max-width: 1100px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.85s ease, transform 0.85s ease;
@@ -121,6 +126,22 @@ button {
 .hero-content.visible {
     opacity: 1;
     transform: translateY(0);
+}
+
+.hero-copy {
+    text-align: left;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.hero-visual img {
+    width: min(100%, 380px);
+    filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.2));
 }
 
 .hero-content h2 {
@@ -232,6 +253,11 @@ button {
     position: relative;
 }
 
+.menu-icon {
+    width: 48px;
+    margin-bottom: 1rem;
+}
+
 .menu-item:hover {
     transform: translateY(-8px);
     box-shadow: 0 18px 32px rgba(62, 39, 35, 0.18);
@@ -276,6 +302,23 @@ button {
     box-shadow: 0 10px 25px rgba(62, 39, 35, 0.18);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border-top: 6px solid rgba(212, 165, 116, 0.92);
+    overflow: hidden;
+}
+
+.testimonial-avatar {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid rgba(212, 165, 116, 0.9);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .testimonial-card:hover {
@@ -349,6 +392,19 @@ button {
 
     .nav {
         gap: 1rem;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-copy {
+        text-align: center;
+    }
+
+    .hero-visual {
+        justify-content: center;
     }
 
     .hero-content h2 {
